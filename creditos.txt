@@ -1,0 +1,10 @@
+﻿CREDITOS E LICENCA
+
+Sound Games FX 1.0
+Desenvolvido por Adriano Matos, com a parceria do Claude (Anthropic).
+
+O Sound Games FX usa o Equalizer APO 1.4.2 (https://sourceforge.net/projects/equalizerapo/), um programa separado, distribuido sob a GNU GPL versao 2, sem garantia.
+
+Ele e instalado na pasta APO, dentro da pasta do Sound Games FX. A licenca (EqualizerAPO-licenca.txt) acompanha o programa e o codigo-fonte fica em APO\fonte.
+
+Na janela de dispositivos que vai abrir, marque o seu fone e o seu microfone e confirme.
